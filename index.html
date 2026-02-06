@@ -1,0 +1,555 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Idrus Abdul Kholik — CV & PORTOFOLIO</title>
+  <meta name="description" content="Web CV Idrus Abdul Kholik — IT Support • DRAFTER • Web Tools • Design" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Particle Canvas (extra crazy) -->
+  <canvas id="fxCanvas" aria-hidden="true"></canvas>
+
+  <!-- Background FX -->
+  <div class="fx" aria-hidden="true">
+    <div class="fx__aurora"></div>
+    <div class="fx__grid"></div>
+    <div class="fx__orbs">
+      <span class="orb o1"></span>
+      <span class="orb o2"></span>
+      <span class="orb o3"></span>
+      <span class="orb o4"></span>
+    </div>
+    <div class="fx__scanline"></div>
+    <div class="fx__vignette"></div>
+  </div>
+
+  <!-- Cursor trail -->
+  <div class="trail" aria-hidden="true"></div>
+
+  <!-- Top Nav -->
+  <header class="top">
+    <a class="brand" href="#home" aria-label="Ke atas">
+      <span class="brand__dot"></span>
+      <span class="brand__name">IDRUS</span>
+      <span class="brand__tag">CV & PORTOFOLIO</span>
+    </a>
+
+    <nav class="nav" aria-label="Navigasi">
+      <a href="#about">Profil</a>
+      <a href="#skills">Skill</a>
+      <a href="#exp">Pengalaman</a>
+      <a href="#projects">Project</a>
+      <a href="#org">Organisasi</a>
+      <a href="#contact" class="nav__cta">Kontak</a>
+    </nav>
+  </header>
+
+  <!-- Scroll Progress -->
+  <div class="scrollbar" aria-hidden="true">
+    <div class="scrollbar__bar" id="scrollbar"></div>
+  </div>
+
+  <main class="page" id="home">
+    <!-- HERO -->
+    <section class="section hero">
+      <div class="wrap hero__grid">
+        <div class="hero__left reveal">
+          <div class="chips">
+            <span class="chip">IT Support</span>
+            <span class="chip">Python Automation</span>
+            <span class="chip">Web Tools</span>
+            <span class="chip">CorelDRAW</span>
+            <span class="chip">Auotcad</span>
+          </div>
+
+          <h1 class="glitch" aria-label="IDRUS ABDUL KHOLIK">
+            <span aria-hidden="true">IDRUS ABDUL KHOLIK</span>
+            IDRUS ABDUL KHOLIK
+            <span aria-hidden="true">IDRUS ABDUL KHOLIK</span>
+          </h1>
+
+          <p class="hero__subtitle">
+            Mahasiswa Semester 7 Teknik Informatika (STMIK IKMI Cirebon) — fokus IT Support & solusi digital operasional:
+            otomasi Python/Excel, web tools sederhana, olah data (termasuk geospasial), plus desain grafis untuk branding.
+          </p>
+
+          <div class="hero__meta">
+            <div class="meta">
+              <span class="meta__k">TTL</span>
+              <span class="meta__v">Ciamis, 01 Oktober 2004</span>
+            </div>
+            <div class="meta">
+              <span class="meta__k">Domisili</span>
+              <span class="meta__v">Banjaranyar, Ciamis</span>
+            </div>
+            <div class="meta">
+              <span class="meta__k">Telepon</span>
+              <a class="meta__v link" href="tel:+6282126830514">0821-2683-0514</a>
+            </div>
+            <div class="meta">
+              <span class="meta__k">Email</span>
+              <a class="meta__v link" href="mailto:Idruskholik2@gmail.com">Idruskholik2@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="actions">
+            <a class="btn btn--primary magnet" href="#contact">Hubungi Saya</a>
+            <a class="btn btn--ghost magnet" href="#projects">Lihat Project</a>
+            <a class="btn btn--holo magnet" href="#skills">Skill Matrix</a>
+          </div>
+
+          <div class="mini">
+            <div class="mini__card">
+              <div class="mini__icon" aria-hidden="true">⚡</div>
+              <div class="mini__txt">
+                <div class="mini__t">Fast Execution</div>
+                <div class="mini__d">Terbiasa bekerja cepat, rapi, dan berbasis SOP.</div>
+              </div>
+            </div>
+            <div class="mini__card">
+              <div class="mini__icon" aria-hidden="true">🧠</div>
+              <div class="mini__txt">
+                <div class="mini__t">Problem Solver</div>
+                <div class="mini__d">Troubleshooting, otomasi, dan perapihan data.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__right reveal">
+          <div class="portrait" role="img" aria-label="Foto Idrus (ganti dengan foto Anda)">
+            <div class="portrait__frame">
+              <!-- Foto Anda: taruh di assets/me.jpg -->
+              <img class="portrait__img" src="profil.jpg
+              " alt="Foto Idrus" onerror="this.src='profil.jpg'; this.classList.add('is-svg');" />
+              <div class="portrait__glow" aria-hidden="true"></div>
+
+              <!-- 3D holo frame -->
+              <div class="holoFrame" aria-hidden="true"></div>
+            </div>
+
+            <div class="badgeStack" aria-hidden="true">
+              <div class="badge b1">HTML/CSS</div>
+              <div class="badge b2">Flask</div>
+              <div class="badge b3">Excel VBA</div>
+              <div class="badge b4">GIS</div>
+            </div>
+          </div>
+
+          <div class="hero__panel">
+            <div class="panel card">
+              <div class="panel__h">Quick Snapshot</div>
+              <div class="panel__b">
+                <div class="kv"><span>Fokus</span><span>IT Support • Otomasi • Web Tools</span></div>
+                <div class="kv"><span>Tambahan</span><span>CorelDRAW • Photoshop</span></div>
+                <div class="kv"><span>Bahasa</span><span>Indonesia (Native) • Inggris (Basic)</span></div>
+              </div>
+              <div class="panel__f">
+                <a class="pill magnet" href="#skills">Skill</a>
+                <a class="pill magnet" href="#exp">Timeline</a>
+                <a class="pill magnet" href="#contact">Contact</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Extra crazy: CSS-only 3D cube -->
+          <div class="cubeWrap" aria-hidden="true">
+            <div class="cube">
+              <div class="face f1">IT</div>
+              <div class="face f2">WEB</div>
+              <div class="face f3">DATA</div>
+              <div class="face f4">DESIGN</div>
+              <div class="face f5">AUTO</div>
+              <div class="face f6">OPS</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a class="scrollHint magnet" href="#about" aria-label="Scroll ke bawah">
+        <span class="scrollHint__dot"></span>
+        <span class="scrollHint__txt">Scroll</span>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <h2 class="h2">Ringkasan Profil</h2>
+          <p class="lead">
+            Mahasiswa Semester 7 Teknik Informatika (STMIK IKMI Cirebon) dengan fokus pada IT Support dan pengembangan solusi digital praktis untuk kebutuhan operasional. Terbiasa membangun web sederhana, otomasi berbasis Python/Excel, serta pengolahan data (termasuk konteks geospasial). Memiliki kekuatan tambahan di bidang desain grafis (CorelDRAW & Adobe Photoshop) untuk mendukung materi komunikasi/branding. Aktif organisasi dan terbiasa memimpin, koordinasi tim, serta dokumentasi kerja.
+          </p>
+        </div>
+
+        <div class="cards">
+          <article class="card card--tilt reveal">
+            <div class="card__top">
+              <div class="card__icon" aria-hidden="true">🎓</div>
+              <div>
+                <div class="card__title">Pendidikan</div>
+                <div class="card__sub">STMIK IKMI Cirebon — Teknik Informatika</div>
+              </div>
+            </div>
+            <div class="card__body">
+              <div class="tagRow">
+                <span class="tag">Semester 7</span>
+                <span class="tag">2022 – 2026 (perkiraan lulus)</span>
+              </div>
+              <p class="muted">
+                Fokus pengembangan skill teknis dan kolaborasi organisasi—menggabungkan problem solving, eksekusi, dan dokumentasi.
+              </p>
+            </div>
+          </article>
+
+          <article class="card card--tilt reveal">
+            <div class="card__top">
+              <div class="card__icon" aria-hidden="true">🛠️</div>
+              <div>
+                <div class="card__title">Core Value</div>
+                <div class="card__sub">Operational-ready & detail oriented</div>
+              </div>
+            </div>
+            <div class="card__body">
+              <ul class="list">
+                <li>IT support & troubleshooting untuk kebutuhan operasional.</li>
+                <li>Otomasi untuk mempercepat proses (Python/Excel).</li>
+                <li>Desain grafis untuk materi promosi & branding.</li>
+              </ul>
+            </div>
+          </article>
+
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section" id="skills">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <h2 class="h2">Skill Matrix</h2>
+          <p class="lead">
+            Kombinasi IT Support, automation, web tools, data processing, GIS, database dasar, dan desain grafis.
+          </p>
+        </div>
+
+        <div class="skillGrid">
+          <div class="skillCol reveal">
+            <h3 class="h3">Hard Skills</h3>
+
+            <div class="meter">
+              <div class="meter__label"><span>IT Support</span><span>Troubleshooting • Install • Operasional</span></div>
+              <div class="meter__bar"><span style="--v: 88%"></span></div>
+            </div>
+
+            <div class="meter">
+              <div class="meter__label"><span>Python</span><span>Automation • Data processing</span></div>
+              <div class="meter__bar"><span style="--v: 82%"></span></div>
+            </div>
+
+            <div class="meter">
+              <div class="meter__label"><span>Flask</span><span>Web tools / dashboard</span></div>
+              <div class="meter__bar"><span style="--v: 72%"></span></div>
+            </div>
+
+            <div class="meter">
+              <div class="meter__label"><span>Excel Advanced & VBA</span><span>Macro • Workflow</span></div>
+              <div class="meter__bar"><span style="--v: 78%"></span></div>
+            </div>
+
+            <div class="meter">
+              <div class="meter__label"><span>GIS & Geospatial</span><span>QGIS • Google Earth Pro</span></div>
+              <div class="meter__bar"><span style="--v: 70%"></span></div>
+            </div>
+          </div>
+
+          <div class="skillCol reveal">
+            <h3 class="h3">Tools & Design</h3>
+
+            <div class="pillCloud">
+              <span class="pill2">HTML</span>
+              <span class="pill2">CSS</span>
+              <span class="pill2">JavaScript (basic)</span>
+              <span class="pill2">Bootstrap / template setara</span>
+              <span class="pill2">Pandas</span>
+              <span class="pill2">GeoPandas</span>
+              <span class="pill2">MySQL (CRUD dasar)</span>
+              <span class="pill2">Excel VBA</span>
+              <span class="pill2">Git (basic)</span>
+              <span class="pill2">VS Code</span>
+              <span class="pill2">CorelDRAW</span>
+              <span class="pill2">Photoshop</span>
+            </div>
+
+            
+            <div class="langBox">
+              <div class="langBox__h">Bahasa</div>
+              <div class="lang">
+                <span>Indonesia</span><span class="lvl">Native</span>
+              </div>
+              <div class="lang">
+                <span>Inggris</span><span class="lvl">Basic</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Extra: marquee neon -->
+        <div class="marquee reveal" aria-hidden="true">
+          <div class="marquee__track">
+            <span>IT SUPPORT</span><span>•</span><span>PYTHON AUTOMATION</span><span>•</span><span>WEB TOOLS</span><span>•</span>
+            <span>DATA PROCESSING</span><span>•</span><span>GIS</span><span>•</span><span>CORELDRAW</span><span>•</span><span>PHOTOSHOP</span><span>•</span>
+            <span>IT SUPPORT</span><span>•</span><span>PYTHON AUTOMATION</span><span>•</span><span>WEB TOOLS</span><span>•</span>
+            <span>DATA PROCESSING</span><span>•</span><span>GIS</span><span>•</span><span>CORELDRAW</span><span>•</span><span>PHOTOSHOP</span><span>•</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="exp">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <h2 class="h2">Pengalaman Kerja</h2>
+          <p class="lead">Timeline dengan efek “neon rail” + hover glow.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="titem reveal">
+            <div class="titem__rail" aria-hidden="true"></div>
+            <div class="titem__dot" aria-hidden="true"></div>
+            <div class="titem__card card card--tilt">
+              <div class="titem__top">
+                <div>
+                  <div class="titem__title">Digital Marketing — Klinik Mahmer Medika</div>
+                  <div class="titem__meta">WFH (Banjarsari, Ciamis) • Juli 2023 – Desember 2023</div>
+                </div>
+                <div class="titem__chip">6 bulan</div>
+              </div>
+              <ul class="list">
+                <li>Mengelola pemasaran digital harian: perencanaan konten & publikasi.</li>
+                <li>Desain materi promosi: poster, banner, feed/story.</li>
+                <li>Copywriting, penjadwalan konten, evaluasi performa berkala.</li>
+                <li>Koordinasi dengan tim internal untuk konsistensi informasi.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="titem reveal">
+            <div class="titem__rail" aria-hidden="true"></div>
+            <div class="titem__dot" aria-hidden="true"></div>
+            <div class="titem__card card card--tilt">
+              <div class="titem__top">
+                <div>
+                  <div class="titem__title">Management Host Live — Login Affiliate</div>
+                  <div class="titem__meta">Cirebon • Juli 2023 – Maret 2024</div>
+                </div>
+                <div class="titem__chip">9 bulan</div>
+              </div>
+              <ul class="list">
+                <li>Operasional host live: penjadwalan, briefing, kesiapan materi (script/produk/offer).</li>
+                <li>Monitoring alur promosi, komunikasi, dan interaksi audiens.</li>
+                <li>Laporan ringkas performa live untuk evaluasi.</li>
+                <li>Koordinasi kebutuhan konten, promosi, dan tindak lanjut.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="titem reveal">
+            <div class="titem__rail" aria-hidden="true"></div>
+            <div class="titem__dot" aria-hidden="true"></div>
+            <div class="titem__card card card--tilt">
+              <div class="titem__top">
+                <div>
+                  <div class="titem__title">Survey & Desain FTTH - CV TRIZA PRATAMA</div>
+                  <div class="titem__meta">Bandung • Juli 2025 – Sekarang</div>
+                </div>
+                <div class="titem__chip">Berjalan</div>
+              </div>
+              <ul class="list">
+                <li>Desain Planing Pembanguan FTTH.</li>
+                <li>Monitoring alur pembangunan FTTH.</li>
+                <li>Desain topology jaringan FTTH.</li>
+                <li>Menghitung BOOQ Material Pembangunan.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <h2 class="h2">Project</h2>
+          
+        </div>
+
+        <div class="projectGrid">
+          <article class="pcard card card--tilt reveal">
+            <div class="pcard__media">
+              <div class="pcard__img" style="--img:url('web: .jpg;')" aria-hidden="true"></div>
+              <div class="pcard__shine" aria-hidden="true"></div>
+              <div class="pcard__label">Case Study</div>
+            </div>
+            <div class="pcard__body">
+              <div class="pcard__title">Web Payment Iuran Pangkalan se-Kecamatan Pamarican</div>
+              <div class="pcard__meta">Role: Developer • Teknologi: Web Static • Fokus: pembayaran & monitoring</div>
+              <ul class="list">
+                <li>Portal sebagai pusat informasi dan alur pembayaran iuran + rekap status.</li>
+                <li>Perapihan struktur data agar mudah ditelusuri per pangkalan.</li>
+                <li>UI responsif untuk pengguna non-teknis + dokumentasi singkat.</li>
+              </ul>
+              <div class="pcard__foot">
+                <span class="tag">Web</span>
+                <span class="tag">Data</span>
+                <span class="tag">Operational</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pcard card card--tilt reveal">
+            <div class="pcard__media">
+              <div class="pcard__img" style="--img:url('web.jpg;')" aria-hidden="true"></div>
+              <div class="pcard__shine" aria-hidden="true"></div>
+              <div class="pcard__label">Case Study</div>
+            </div>
+            <div class="pcard__body">
+              <div class="pcard__title">Develope Web Tools DRAFTER</div>
+              <div class="pcard__meta">Role: — • Developer</div>
+              <ul class="list">
+                <li>Mengembangkan website internal untuk membantu pekerjaan drafter, mulai dari pengolahan data lapangan, visualisasi, hingga perhitungan teknis.</li>
+                <li>Membangun tools untuk menghasilkan dokumen APD bangunan jaringan secara otomatis berdasarkan data teknis proyek.</li>
+                <li>UI Mengembangkan website untuk menghitung BOQ material jaringan secara otomatis menggunakan data KMZ sebagai input utama.</li>
+              </p>
+              <div class="pcard__foot">
+                <span class="tag">Web</span>
+                <span class="tag">Tools</span>
+              </div>
+            </div>
+          </article>
+
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- ORG -->
+    <section class="section" id="org">
+      <div class="wrap">
+        <div class="section__head reveal">
+          <h2 class="h2">Organisasi</h2>
+          <p class="lead">Aktif organisasi; leadership, koordinasi tim, komunikasi, dan dokumentasi.</p>
+        </div>
+
+        <div class="orgGrid">
+          <article class="card card--tilt reveal">
+            <div class="card__top">
+              <div class="card__icon" aria-hidden="true">👑</div>
+              <div>
+                <div class="card__title">Ketua Umum — Dewan Perwakilan Mahasiswa</div>
+                <div class="card__sub">STMIK IKMI Cirebon • 2023 – 2024</div>
+              </div>
+            </div>
+            <ul class="list">
+              <li>Koordinasi program dan rapat organisasi.</li>
+              <li>Eksekusi kegiatan sesuai rencana + konsistensi administrasi.</li>
+              <li>Menjembatani komunikasi antar divisi/anggota.</li>
+            </ul>
+          </article>
+
+          <article class="card card--tilt reveal">
+            <div class="card__top">
+              <div class="card__icon" aria-hidden="true">📌</div>
+              <div>
+                <div class="card__title">Sekretaris — Dewan Kerja Ranting Pamarican</div>
+                <div class="card__sub">Pamarican • 2021 – 2024</div>
+              </div>
+            </div>
+            <ul class="list">
+              <li>Administrasi, surat-menyurat, notulen, arsip kegiatan.</li>
+              <li>Koordinasi jadwal, agenda, komunikasi internal/eksternal.</li>
+            </ul>
+          </article>
+
+          <article class="card card--tilt reveal">
+            <div class="card__top">
+              <div class="card__icon" aria-hidden="true">🗂️</div>
+              <div>
+                <div class="card__title">Sekretaris — Keluarga Mahasiswa Ciamis (Regional Cirebon)</div>
+                <div class="card__sub">Cirebon • 2022 – 2024</div>
+              </div>
+            </div>
+            <ul class="list">
+              <li>Dokumentasi organisasi, pencatatan rapat, agenda kegiatan.</li>
+              <li>Koordinasi antar anggota dan pengelolaan informasi.</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="orbital reveal" aria-hidden="true">
+          <div class="orbital__core">Leadership</div>
+          <div class="orbital__ring r1"></div>
+          <div class="orbital__ring r2"></div>
+          <div class="orbital__ring r3"></div>
+          <div class="orbital__sat s1">Coordination</div>
+          <div class="orbital__sat s2">Documentation</div>
+          <div class="orbital__sat s3">Execution</div>
+          <div class="orbital__sat s4">Communication</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+     
+
+        <div class="contactGrid">
+          <div class="card contactCard reveal">
+            <div class="contactCard__h">Let’s build something</div>
+            <p class="muted">
+              Saya siap membantu implementasi web tools, otomasi workflow, IT support, atau desain materi branding.
+            </p>
+
+            <div class="contactList">
+              <a class="contactItem magnet" href="mailto:Idruskholik2@gmail.com">
+                <span class="contactItem__k">Email</span>
+                <span class="contactItem__v">Idruskholik2@gmail.com</span>
+              </a>
+              <a class="contactItem magnet" href="tel:+6282126830514">
+                <span class="contactItem__k">Telepon</span>
+                <span class="contactItem__v">0821-2683-0514</span>
+              </a>
+              <div class="contactItem">
+                <span class="contactItem__k">Domisili</span>
+                <span class="contactItem__v">Banjaranyar, Ciamis</span>
+              </div>
+            </div>
+
+          
+
+            <div class="sig">
+              <span class="sig__line"></span>
+              <span class="sig__txt">© <span id="y">2026</span> Idrus Abdul Kholik</span>
+              <span class="sig__line"></span>
+            </div>
+          </div>
+
+         
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bottom" aria-hidden="true">
+    <div class="bottom__beam"></div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
